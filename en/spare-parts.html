@@ -29,8 +29,8 @@
 <meta property="og:url" content="https://labanalyt.kz/en/spare-parts.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../images/favicon.png">
-<link rel="apple-touch-icon" href="../images/favicon.png">
-<meta name="theme-color" content="#051045">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="theme-color" content="#051045"><link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -151,7 +151,7 @@
     <img src="../images/logo-en.png" alt="LabAnalyt" class="logo-m" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'text-lg font-extrabold',style:'color:var(--ink)',textContent:'LabAnalyt'}))">
     <button id="close" aria-label="Close" class="p-1.5 -mr-1.5"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#051045" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
-  <nav class="px-5 pb-6"><a href="index.html" class="mnav block py-3 border-b border-slate-100 t-h3">Home</a><a href="products.html" class="mnav block py-3 border-b border-slate-100 t-h3">Equipment</a><a href="spare-parts.html" class="mnav block py-3 border-b border-slate-100 t-h3">Parts</a><a href="service.html" class="mnav block py-3 border-b border-slate-100 t-h3">Service</a><a href="about.html" class="mnav block py-3 border-b border-slate-100 t-h3">About</a><a href="contacts.html" class="mnav block py-3 border-b border-slate-100 t-h3">Contacts</a>
+  <nav class="px-5 pb-6"><a href="index.html" class="mnav block py-3 border-b border-slate-100 t-h3">Home</a><a href="products.html" class="mnav block py-3 border-b border-slate-100 t-h3">Equipment</a><a href="spare-parts.html" class="mnav block py-3 border-b border-slate-100 t-h3">Parts</a><a href="service.html" class="mnav block py-3 border-b border-slate-100 t-h3">Service</a><a href="about.html" class="mnav block py-3 border-b border-slate-100 t-h3">About</a><a href="contacts.html" class="mnav block py-3 border-b border-slate-100 t-h3">Contacts</a><a href="prilozhenie.html" class="mnav block py-3 border-b border-slate-100 t-h3">App</a>
     <div class="mt-5 space-y-3">
       <a href="tel:+77074626711" class="block text-lg font-extrabold" style="color:var(--ink)">+7 707 462 6711</a>
       <button onclick="openLead('')" class="btn w-full">Request a quote</button>
@@ -239,5 +239,6 @@ document.addEventListener('DOMContentLoaded',function(){laBottom();
 var b=document.getElementById('backBtn');if(b&&history.length<=1)b.style.display='none';});
 
 </script>
+<script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});</script>
 </body>
 </html>
