@@ -1,6 +1,6 @@
 /* LabAnalyt: офлайн-режим приложения. Версия кэша = VER из build.py */
 "use strict";
-var VER = "2612050430";
+var VER = "2612300945";
 var CACHE = "lab-" + VER;
 var APP = "/prilozhenie.html";
 var CORE = [
